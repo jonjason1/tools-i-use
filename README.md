@@ -32,6 +32,18 @@ Curated by [Jon Jason](https://jonjason.com/?utm_source=awesome-repos&utm_medium
 | [usestrix/strix](https://github.com/usestrix/strix) | Autonomous AI pentesting agents. Runs your app in a Docker sandbox, finds vulnerabilities and proves them with a working exploit instead of a static-analysis guess. | Apache-2.0 |
 | [morluto/rea](https://github.com/morluto/rea) | Reverse Engineer Anything — one MCP that drives Ghidra, JADX, Frida and friends so an agent can explain how an app or binary works, down to the native code. Bring your own engines; for software you own or are authorized to examine. | MIT |
 
+## Privacy
+
+| Repo | What it does | License |
+|---|---|---|
+| [onionshare/onionshare](https://github.com/onionshare/onionshare) | Share files straight from your own computer over Tor. No upload to Drive or WeTransfer — just a random onion link the other person opens in Tor Browser. Your machine has to stay on until they finish. | GPL-3.0 |
+| [veracrypt/VeraCrypt](https://github.com/veracrypt/VeraCrypt) | Encrypts a folder, USB drive or whole disk with a password and no spare recovery key. Built from TrueCrypt. If you forget the password, nobody can recover it. | Apache-2.0 / TrueCrypt-3.0 |
+| [signalapp/Signal-Android](https://github.com/signalapp/Signal-Android) | End-to-end encrypted messenger that keeps almost no data about you. Also [iOS](https://github.com/signalapp/Signal-iOS). | AGPL-3.0 |
+| [mvt-project/mvt](https://github.com/mvt-project/mvt) | Amnesty International Security Lab toolkit that checks an iPhone or Android backup against known spyware indicators. Only catches documented spyware. | MVT License 1.1 |
+| [mullvad/mullvadvpn-app](https://github.com/mullvad/mullvadvpn-app) | Open-source VPN client with no email, username or password. You get a random 16-digit account number and can pay with cash. | GPL-3.0 |
+| [tpo/applications/tor-browser](https://gitlab.torproject.org/tpo/applications/tor-browser) | Routes traffic through three volunteer relays so the sites you visit cannot trace it back to you. Set the security level to Safest. Slow, so save it for sensitive browsing. | MPL-2.0 |
+| [GrapheneOS/platform_manifest](https://github.com/GrapheneOS/platform_manifest) | Hardened Android replacement for Google Pixel phones. Auto-reboots after a timer you choose, and a panic PIN wipes the phone. | check repo |
+
 ## Writing and anti-slop
 
 | Repo | What it does | License |
