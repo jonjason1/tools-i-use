@@ -24,6 +24,8 @@ Curated by [Jon Jason](https://jonjason.com/?utm_source=awesome-repos&utm_medium
 | [robonuggets/doctor-plus](https://github.com/robonuggets/doctor-plus) | Runs `/doctor`, then audits your workspace against the six context-engineering shifts Anthropic published for the Claude 5 models. Reports first, fixes only on approval. | CC BY 4.0 |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | About twenty small, composable engineering skills — TDD, code review, diagnosing bugs, spec to tickets — that deliberately refuse to own your process the way BMAD or Spec-Kit do. `/wait-what`, in `skills/productivity`, makes the agent re-pitch a message that didn't land, in plain Simplified Technical English. | MIT |
 | [dmmulroy/skills](https://github.com/dmmulroy/skills) | Home of `/bro` — six lines that make the agent drop the jargon and restate its last message like one human talking to another. Also carries Effect service design and Cloudflare composition-root skills. | MIT |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | Everything Claude Code: a ready-made harness of agents, skills, rules and memory for Claude Code, Codex, Cursor and more. `/learn-eval` saves what worked in a session so the next one starts with those lessons. | MIT |
+| [obra/superpowers](https://github.com/obra/superpowers) | Agentic skills framework and development methodology that makes the agent clarify, plan and test before it writes code. | MIT |
 
 ## Security
 
@@ -98,6 +100,7 @@ Curated by [Jon Jason](https://jonjason.com/?utm_source=awesome-repos&utm_medium
 |---|---|---|
 | [browser-use/video-use](https://github.com/browser-use/video-use) | Drive a browser from video. | check repo |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | HTML/CSS/GSAP in, deterministic MP4 out. Agent-native motion graphics — the model writes a webpage and gets a video, no Remotion bundler dance. Runs fully local, no HeyGen account or key. | Apache-2.0 |
+| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 99 ready-made film styles for Claude Code motion graphics, each a style prompt plus a demo film Claude made entirely in code. Pick one so your videos stop looking like everyone else's, or mix them into your own style. | MIT (code) / CC BY-NC 4.0 (docs) |
 | [argmaxinc/WhisperKit](https://github.com/argmaxinc/WhisperKit) | On-device Whisper for Apple silicon. Fast. | MIT |
 | [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio) | Swift audio inference. | check repo |
 | [YouMind-OpenLab/awesome-seedance-2-prompts](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) | Prompt patterns for Seedance video. | check repo |
@@ -182,6 +185,7 @@ Additional projects and services to explore. A listing does not imply an endorse
 | [smixs/visual-skills](https://github.com/smixs/visual-skills) | Visual design skills for AI agents. | check repo |
 | [anthropics/skills/tree/main/skills/canvas-design](https://github.com/anthropics/skills/tree/main/skills/canvas-design) | Anthropic skill for canvas-based visual design. | check repo |
 | [anthropics/skills/tree/main/skills/theme-factory](https://github.com/anthropics/skills/tree/main/skills/theme-factory) | Anthropic skill for creating reusable themes. | check repo |
+| [anthropics/skills/tree/main/skills/skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) | Anthropic skill that interviews you about a job you keep repeating, then writes, tests and refines it into a reusable skill. | Apache-2.0 |
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | Open design tooling and workflows. | check repo |
 | [danilo-znamerovszkij/draw-your-font](https://github.com/danilo-znamerovszkij/draw-your-font) | Tool for drawing a custom font. | check repo |
 | [hoainho/img2threejs](https://github.com/hoainho/img2threejs) | Converts images into Three.js scenes. | check repo |
@@ -255,6 +259,7 @@ Additional projects and services to explore. A listing does not imply an endorse
 | [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. | check repo |
 | [ItsssssJack/SlopMonster](https://github.com/ItsssssJack/SlopMonster) | Turn AI-written copy into copy a human would ship. Lint for AI tells, cleanse with a rival model, lint again. | MIT |
 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. | Apache-2.0 |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | Turns any website into clean text an agent can read: search, scrape, crawl, map a whole site, parse PDFs, and pull a site's branding. Saves tokens versus feeding raw HTML. | AGPL-3.0 |
 | [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) | MCP server for web crawling and extraction. | check repo |
 | [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) | Monitors websites for changes and sends alerts. | check repo |
 | [kevinwatt/yt-dlp-mcp](https://github.com/kevinwatt/yt-dlp-mcp) | MCP tools for YouTube metadata and transcripts. | check repo |
