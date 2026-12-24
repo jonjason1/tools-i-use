@@ -109,6 +109,8 @@ Curated by [Jon Jason](https://jonjason.com/?utm_source=awesome-repos&utm_medium
 | [robonuggets/seedance-skill](https://github.com/robonuggets/seedance-skill) | Seedance 2.0 for liquid-glass motion graphics. Screenshot an app, get a promo clip. | check repo |
 | [robonuggets/fantastic-posters](https://github.com/robonuggets/fantastic-posters) | 31 poster styles on GPT Image 2 — it picks the right style from your brief instead of making you name one. | MIT |
 | [bradautomates/claude-video](https://github.com/bradautomates/claude-video) | Give Claude eyes on any video — yt-dlp pulls it down, ffmpeg cuts the frames, Whisper fills in the audio when there are no captions. This is how I read TikToks and Reels, which Gemini won't touch from a URL. | MIT |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Launch films and motion design made in code by your coding agent. You get the film and the code behind it, so you can change anything. | MIT |
+| [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | Sound effects for coding agents. Ask in plain words and it makes the sound on your own computer, yours to use commercially with no credit needed. | MIT |
 
 ## Odds and ends
 
