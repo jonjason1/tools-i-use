@@ -26,6 +26,16 @@ Curated by [Jon Jason](https://jonjason.com/?utm_source=awesome-repos&utm_medium
 | [dmmulroy/skills](https://github.com/dmmulroy/skills) | Home of `/bro` — six lines that make the agent drop the jargon and restate its last message like one human talking to another. Also carries Effect service design and Cloudflare composition-root skills. | MIT |
 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | Everything Claude Code: a ready-made harness of agents, skills, rules and memory for Claude Code, Codex, Cursor and more. `/learn-eval` saves what worked in a session so the next one starts with those lessons. | MIT |
 | [obra/superpowers](https://github.com/obra/superpowers) | Agentic skills framework and development methodology that makes the agent clarify, plan and test before it writes code. | MIT |
+| [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | Trims noisy command output before it reaches the model, so tests, logs and git use far fewer tokens. The project claims 60 to 90% less on common commands. | Apache-2.0 |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Remembers what the agent did in past sessions and loads the relevant parts into the next one. | Apache-2.0 |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Code review tool from Alibaba that runs fixed checks first and uses an AI agent for the rest. Leaves line-level comments. | Apache-2.0 |
+| [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter) | Self-hosted API that runs Claude Code, Codex, Hermes and other coding agents through one interface. | Apache-2.0 |
+| [XMihura/Kanvas](https://github.com/XMihura/Kanvas) | Visual board for managing projects with both people and AI agents. | MIT |
+| [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | Beginner course on building the setup around an AI agent, starting from zero. | MIT |
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | Official Claude Code repo. The [changelog](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md) is the quickest way to see what changed in each version. | check repo |
+| [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) | Anthropic's hands-on prompt engineering course. | check repo |
+| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | Vercel's official collection of agent skills. | check repo |
+| [franzenzenhofer/big-arrow-on-the-screen](https://github.com/franzenzenhofer/big-arrow-on-the-screen) | Lets an agent draw arrows, boxes and text on your Mac screen to show you where to look. | MIT |
 
 ## Security
 
@@ -33,6 +43,7 @@ Curated by [Jon Jason](https://jonjason.com/?utm_source=awesome-repos&utm_medium
 |---|---|---|
 | [usestrix/strix](https://github.com/usestrix/strix) | Autonomous AI pentesting agents. Runs your app in a Docker sandbox, finds vulnerabilities and proves them with a working exploit instead of a static-analysis guess. | Apache-2.0 |
 | [morluto/rea](https://github.com/morluto/rea) | Reverse Engineer Anything — one MCP that drives Ghidra, JADX, Frida and friends so an agent can explain how an app or binary works, down to the native code. Bring your own engines; for software you own or are authorized to examine. | MIT |
+| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | AI pentester for web apps and APIs. Reads the source, then runs real exploits to prove a vulnerability. Only use it on systems you own or have permission to test. | AGPL-3.0 |
 
 ## Privacy
 
@@ -69,6 +80,9 @@ Curated by [Jon Jason](https://jonjason.com/?utm_source=awesome-repos&utm_medium
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | Animation and interaction craft from someone who genuinely has it. | check repo |
 | [nhn/tui.image-editor](https://github.com/nhn/tui.image-editor) | Full browser image editor. | MIT |
 | [scaleflex/filerobot-image-editor](https://github.com/scaleflex/filerobot-image-editor) | Same category, different trade-offs. | MIT |
+| [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) | Design skills for coding agents: landing pages from scratch and structured Figma files. | MIT |
+| [kelvinkn17/skills](https://github.com/kelvinkn17/skills) | Two animation skills: glowing 3D particle graphics and animated isometric icons. | MIT |
+| [penpot/penpot](https://github.com/penpot/penpot) | Open-source design platform for product teams. | MPL-2.0 |
 
 ## Research and knowledge
 
@@ -82,6 +96,10 @@ Curated by [Jon Jason](https://jonjason.com/?utm_source=awesome-repos&utm_medium
 | [garrytan/gbrain](https://github.com/garrytan/gbrain) | Personal knowledge system. | check repo |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | The stack around it. | check repo |
 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turns a folder into a force-directed graph. | check repo |
+| [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | Second brain for Obsidian and Claude Code. Give it a source and it reads, links and files it as plain Markdown. | MIT |
+| [eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) | Shared memory for Claude Code, Codex and other agents, kept as Markdown in an Obsidian vault. | MIT |
+| [jordan-gibbs/hyperresearch](https://github.com/jordan-gibbs/hyperresearch) | Deep research for Claude Code or Codex that saves what it finds to a searchable wiki. | MIT |
+| [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | Open OCR model for reading long documents in one pass. | MIT |
 
 ## Infrastructure and integrations
 
@@ -111,6 +129,29 @@ Curated by [Jon Jason](https://jonjason.com/?utm_source=awesome-repos&utm_medium
 | [bradautomates/claude-video](https://github.com/bradautomates/claude-video) | Give Claude eyes on any video — yt-dlp pulls it down, ffmpeg cuts the frames, Whisper fills in the audio when there are no captions. This is how I read TikToks and Reels, which Gemini won't touch from a URL. | MIT |
 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | Launch films and motion design made in code by your coding agent. You get the film and the code behind it, so you can change anything. | MIT |
 | [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) | Sound effects for coding agents. Ask in plain words and it makes the sound on your own computer, yours to use commercially with no credit needed. | MIT |
+| [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | Tell your agent what to change in a video and it edits the file on your own computer with FFmpeg, then checks it. | MIT |
+| [tmoroney/auto-subs](https://github.com/tmoroney/auto-subs) | Makes subtitles on your own computer and connects to DaVinci Resolve, Premiere and After Effects. | MIT |
+| [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) | Official Higgsfield skills for making images, videos and brand visuals from a coding agent. | MIT |
+| [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | Open video generation models. | Apache-2.0 |
+| [TMElyralab/MuseTalk](https://github.com/TMElyralab/MuseTalk) | Real-time lip sync that matches a face to new audio. | MIT |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Community plugin that lets an AI model control Blender. | GPL-3.0 |
+| [patch-gg/anymove](https://github.com/patch-gg/anymove) | Motion capture for any creature from one AI video, exported as a 3D file. | Apache-2.0 |
+| [nanocle/Charakuru](https://github.com/nanocle/Charakuru) | Kit for turning one full-body character image into a 3D avatar (VRM 1.0). | check repo |
+
+## Running and learning AI models
+
+| Repo | What it does | License |
+|---|---|---|
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | Run and train AI models on your own computer. | Apache-2.0 |
+| [ekzhang/resin](https://github.com/ekzhang/resin) | Experimental library for building the engines that run AI models. | Apache-2.0 |
+| [FareedKhan-dev/train-llm-from-scratch](https://github.com/FareedKhan-dev/train-llm-from-scratch) | Train your own small language model step by step, from downloading data to generating text. | MIT |
+| [karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero) | Andrej Karpathy's neural networks course, from the basics up. | MIT |
+| [karpathy/micrograd](https://github.com/karpathy/micrograd) | A tiny neural network library, small enough to read in one sitting. | MIT |
+| [karpathy/minbpe](https://github.com/karpathy/minbpe) | Short, clean code that shows how text becomes tokens. | MIT |
+| [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | Simple code for training medium-sized GPT models. | MIT |
+| [karpathy/nanochat](https://github.com/karpathy/nanochat) | A full ChatGPT-style model you can train on a small budget. | MIT |
+| [karpathy/llm.c](https://github.com/karpathy/llm.c) | Language model training in plain C and CUDA. | MIT |
+| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | AI agents that run their own training experiments on one GPU. | check repo |
 
 ## Odds and ends
 
@@ -120,6 +161,12 @@ Curated by [Jon Jason](https://jonjason.com/?utm_source=awesome-repos&utm_medium
 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | Focus tooling that doesn't nag. | check repo |
 | [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute) | Model routing. | check repo |
 | [per-simmons/clone-app-pat-pro-public](https://github.com/per-simmons/clone-app-pat-pro-public) | App cloning workflow. | check repo |
+| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | Multi-agent research framework for financial trading. A research project, not financial advice. | Apache-2.0 |
+| [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | Desktop finance terminal with market analytics, investment research and economic data. | AGPL-3.0 |
+| [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) | Eleven Claude skills for scanning charts, tracking news and replaying trades. Not financial advice. | MIT |
+| [offpolicyinc/deep-sports-analysis](https://github.com/offpolicyinc/deep-sports-analysis) | Turns tennis video into player skeletons, ball tracking and shot data. | MIT |
+| [molence/Mol-1](https://github.com/molence/Mol-1) | Open models for biology and molecules. | Apache-2.0 |
+| [cranebeaker/coop-anything](https://github.com/cranebeaker/coop-anything) | MCP server and playbook for adding co-op play to single-player games with an agent. | MIT |
 
 ---
 
