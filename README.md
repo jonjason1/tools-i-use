@@ -151,7 +151,7 @@ Curated by [Jon Jason](https://jonjason.com/?utm_source=awesome-repos&utm_medium
 | [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | Simple code for training medium-sized GPT models. | MIT |
 | [karpathy/nanochat](https://github.com/karpathy/nanochat) | A full ChatGPT-style model you can train on a small budget. | MIT |
 | [karpathy/llm.c](https://github.com/karpathy/llm.c) | Language model training in plain C and CUDA. | MIT |
-| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | AI agents that run their own training experiments on one GPU. | check repo |
+| [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | AI agents that run their own training experiments on one GPU. Need GPUs? [SF Compute's Autoresearch](https://autoresearch.sfcompute.com) rents H100/B300 GPUs to your agent by the minute (MCP server, paid). | check repo |
 
 ## Odds and ends
 
